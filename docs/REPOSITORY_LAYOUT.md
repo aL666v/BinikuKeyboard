@@ -28,4 +28,4 @@ Install the compiled plugins in `<GameDirectory>\\scripts\\`:
     └── BinikuCaption.asi
 ```
 
-The source build outputs stay under the repository's `build\\Win32\\Release\\` directory. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
+The native build outputs remain under `build\\Win32\\Release\\`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build\\GameInstall\\scripts\\` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
