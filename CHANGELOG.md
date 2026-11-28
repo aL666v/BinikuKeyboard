@@ -26,7 +26,7 @@ This source archive consolidates the components developed for the Biniku no Kaor
 ### Caption support and upstream credits
 
 - Added a separate Win32 x86 `BinikuCaption.ASI` source project that reimplements the four Inspection Mode caption buffer replacements without a Direct3D proxy. This source remains uncompiled and not runtime-tested; see its README and `docs/CAPTION_PORTING_NOTES.md`.
-- Recorded the user-confirmed test of the original upstream `d3d9.dll` copied and renamed to `BinikuCaption.asi`; it works with the keyboard ASI and DXVK.
+- Recorded the user-confirmed test of the original upstream `d3d9.dll` copied and renamed to `BinikuCaption.asi`; it works alongside the keyboard ASI through Ultimate ASI Loader.
 - Credited **Cosetto** for supplying the caption DLL in upstream issue #1 and **YounTL** for acknowledging and publishing a release containing it.
 - Credited **Leticiel** for the `mes.zip` backlog text-wrapping fix attached to issue comment #2137239081.
 - Added a local helper script to copy and rename an upstream caption DLL without changing its contents. Neither upstream binary nor message-resource attachment is redistributed in this archive because no explicit redistribution license was identified.
