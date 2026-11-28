@@ -1,0 +1,29 @@
+# Visual Studio / MSBuild
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Native build output
+build/
+*.asi
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# Local game configuration and logs
+controls.ini
+BinikuKeyboard.log
+BinikuCaption.log

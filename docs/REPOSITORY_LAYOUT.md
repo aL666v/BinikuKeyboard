@@ -1,0 +1,14 @@
+# Repository components
+
+- `BinikuKeyboard.ASI/`: tested C++ keyboard movement plugin source.
+- `BinikuCaption.ASI/`: separate C++ source reimplementation of the four caption patches; still needs its own build/runtime verification.
+- `BinikuKeyboard.Config/`: Kotlin / Jetpack Compose Desktop configuration utility, currently version 0.5.0.
+- `Shared/`: native settings, INI synchronization, and window utility code shared by the keyboard ASI.
+- `BinikuMods.sln`: combined Visual Studio solution for both native plugins.
+- `Build-ASIs-Release-Win32.bat`: builds both ASI projects.
+- `Build-Config-Portable-Windows.bat`: builds the Windows x64 Compose app image.
+- `Build-All-Windows.bat`: sequential convenience build for the native ASIs and GUI.
+- `controls.ini.example`: new-installation settings example. Do not use it to overwrite an existing user configuration.
+
+- `tools/Install-UpstreamCaptionASI.ps1`: copies a locally obtained upstream DLL to `BinikuCaption.asi` and verifies the copy hash.
+- `docs/UPSTREAM-TRANSLATION-CONTRIBUTIONS.md`: credits Cosetto, YounTL, and Leticiel.
