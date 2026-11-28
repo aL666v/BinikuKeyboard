@@ -10,6 +10,14 @@
 # Native build output
 build/
 *.asi
+
+# Keep native source folders (their names end in .ASI).
+!BinikuKeyboard.ASI/
+!BinikuKeyboard.ASI/**
+!BinikuCaption.ASI/
+!BinikuCaption.ASI/**
+
+# Other compiled output
 *.dll
 *.exe
 *.pdb

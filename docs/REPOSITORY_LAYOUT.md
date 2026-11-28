@@ -1,34 +1,38 @@
-# Repository components
+# Repository layout
 
-- `BinikuKeyboard.ASI/`: tested C++ keyboard movement plugin source.
-- `BinikuCaption.ASI/`: separate C++ source reimplementation of the four caption patches; still needs its own build/runtime verification.
-- `BinikuKeyboard.Config/`: Kotlin / Jetpack Compose Desktop configuration utility, currently version 0.5.0.
-- `Shared/`: native settings, INI synchronization, and window utility code shared by the keyboard ASI.
-- `BinikuMods.sln`: combined Visual Studio solution for both native plugins.
-- `Build-ASIs-Release-Win32.bat`: builds both ASI projects.
-- `Build-Config-Portable-Windows.bat`: builds the Windows x64 Compose app image.
-- `Build-All-Windows.bat`: sequential convenience build for the native ASIs and GUI.
-- `controls.ini.example`: new-installation settings example. Do not use it to overwrite an existing user configuration.
+## Main components
 
-- `tools/Install-UpstreamCaptionASI.ps1`: copies a locally obtained upstream DLL to `BinikuCaption.asi` and verifies the copy hash.
-- `docs/UPSTREAM-TRANSLATION-CONTRIBUTIONS.md`: credits Cosetto, YounTL, and Leticiel.
+- `BinikuKeyboard.ASI/`: tested C++ keyboard-movement plugin source (Win32 x86).
+- `BinikuCaption.ASI/`: experimental C++ reimplementation of the four Inspection Mode caption patches (Win32 x86).
+- `BinikuKeyboard.Config/`: Kotlin and Jetpack Compose Desktop configuration utility (Windows x64).
+- `Shared/`: native configuration, INI synchronization, and window utilities shared by the keyboard plugin.
+- `BinikuMods.sln`: Visual Studio solution for both native ASI projects.
+- `Build-ASIs-Release-Win32.bat`: builds both native projects and stages the plugins.
+- `Build-Config-Portable-Windows.bat`: builds the portable Windows GUI.
+- `Build-All-Windows.bat`: runs both build scripts.
+- `controls.ini.example`: starter configuration for a new installation.
+- `tools/Install-UpstreamCaptionASI.ps1`: copies a locally obtained upstream caption DLL to `scripts/BinikuCaption.asi` and verifies the copy hash.
+
+## Build output
+
+The native projects output to `build/Win32/Release/`. The ASI build script also stages both plugins in `build/GameInstall/scripts/`.
+
+The GUI app image is created under `BinikuKeyboard.Config/build/compose/binaries/main/app/`.
+
+Build products and local game configuration are ignored by Git. The two `.ASI` source directories are explicitly kept in version control even though their names match the compiled-plugin ignore pattern.
 
 ## Game installation layout
 
-Install the compiled plugins in `<GameDirectory>/scripts/`:
+Keep the loader and configuration in the game folder. Put the plugins in its `scripts` subfolder:
 
 ```text
 <GameDirectory>/
 ├── AI6WIN.exe
-├── dinput8.dll                 # Ultimate ASI Loader
-├── controls.ini                # Keyboard ASI configuration
+├── dinput8.dll                 # 32-bit Ultimate ASI Loader
+├── controls.ini                # Keyboard plugin settings
 └── scripts/
     ├── BinikuKeyboard.asi
-    └── BinikuCaption.asi
+    └── BinikuCaption.asi       # Optional caption plugin
 ```
 
-The native build outputs remain under `build/Win32/Release/`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build/GameInstall/scripts/` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader and `controls.ini` are not moved into `scripts`.
-
-## Loader compatibility
-
-Ultimate ASI Loader documents `scripts` as a supported ASI plugin directory. Its default `LoadFromScriptsOnly=0` scans both the loader folder and supported plugin folders, including `scripts`. The exact Biniku deployment in this folder should still be confirmed with a quick launch test after moving the two ASIs.
+Ultimate ASI Loader documents `scripts` as a supported plugin directory. See its [usage instructions](https://github.com/ThirteenAG/Ultimate-ASI-Loader#usage). Do not move `dinput8.dll` or `controls.ini` into `scripts`.
