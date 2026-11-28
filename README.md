@@ -1,4 +1,4 @@
-# BinikuKeyboard — A mod that adds keyboard inputs to its Exploration mode in _Biniku no Kaori ~Netori Netorare Yari Yarare~_
+# BinikuKeyboard — A mod that adds keyboard inputs to its Exploration mode in _Biniku no Kaori -Netori Netorare Yari Yarare-_
 
 ## Features
 
