@@ -1,7 +1,5 @@
 # BinikuKeyboard — A mod that adds keyboard inputs to its Exploration mode in _Biniku no Kaori -Netori Netorare Yari Yarare-_
 
-## Features
-
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
 - **W** — forward movement. With cautious approach enabled, each fresh press produces one timed forward step and releases automatically.
