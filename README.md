@@ -2,7 +2,7 @@
 
 ### Demo
 
-https://video.yourimageshare.com/?vid=zdALTeQxQc.mp4
+<iframe width="1280" height="720" src="//sendvid.com/embed/3dydo9ug" frameborder="0" allowfullscreen></iframe>
 
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
