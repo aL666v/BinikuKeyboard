@@ -93,7 +93,7 @@ build\Win32\Release\BinikuKeyboard.asi
 build\Win32\Release\BinikuCaption.asi
 ```
 
-The source-built `BinikuCaption.asi` is experimental and has not yet been validated as equivalent to the upstream binary rename.
+The source-built `BinikuCaption.asi` is experimental and has not yet been validated as equivalent to the upstream binary rename. After a successful native build, both plugins are also staged under `build/GameInstall/scripts/` for convenient copying.
 
 ### Build the Compose Desktop configuration utility
 
@@ -138,7 +138,7 @@ Build-All-Windows.bat
    **Option B — experimental source port:** build `BinikuCaption.ASI/` and copy `build\Win32\Release\BinikuCaption.asi` beside the game. Test it separately before relying on it.
 
 6. Do not install both caption options simultaneously. They patch the same caption locations.
-7. If using DXVK, keep DXVK's own `d3d9.dll` in the game root. Ultimate ASI Loader remains as `dinput8.dll` in the game root; both Biniku plugins live under `scripts\\`. Keep `controls.ini` in the game root. Do not replace DXVK's DLL.
+7. If using DXVK, keep DXVK's own `d3d9.dll` in the game root. Ultimate ASI Loader remains as `dinput8.dll` in the game root; both Biniku plugins live under `scripts/`. Keep `controls.ini` in the game root. Do not replace DXVK's DLL.
 8. Build or copy the configuration utility and use **Locate AI6WIN.exe** to select the game directory when necessary.
 
 ## Upstream translation contributions
