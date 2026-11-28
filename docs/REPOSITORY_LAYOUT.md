@@ -12,3 +12,20 @@
 
 - `tools/Install-UpstreamCaptionASI.ps1`: copies a locally obtained upstream DLL to `BinikuCaption.asi` and verifies the copy hash.
 - `docs/UPSTREAM-TRANSLATION-CONTRIBUTIONS.md`: credits Cosetto, YounTL, and Leticiel.
+
+## Game installation layout
+
+Install the compiled plugins in `<GameDirectory>\\scripts\\`:
+
+```text
+<GameDirectory>/
+├── AI6WIN.exe
+├── dinput8.dll                 # Ultimate ASI Loader
+├── d3d9.dll                    # DXVK, when used
+├── controls.ini                # Keyboard ASI configuration
+└── scripts/
+    ├── BinikuKeyboard.asi
+    └── BinikuCaption.asi
+```
+
+The source build outputs stay under the repository's `build\\Win32\\Release\\` directory. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
