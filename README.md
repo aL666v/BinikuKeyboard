@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # BinikuKeyboard — Biniku no Kaori keyboard controls and caption support
+=======
+# BinikuKeyboard — A mod that adds keyboard movement support to _Biniku no Kaori -Netori Netorare Yari Yarare-_ / _Scent of Seductive Flesh_
+>>>>>>> cd68c5d2f800c10ba91d2ad0eee98f2621d6f9b0
 
 A source repository for keyboard-driven exploration and Inspection Mode caption support for **Biniku no Kaori** (AI6WIN engine).
 
