@@ -2,7 +2,7 @@
 
 ### Demo
 
-<iframe width="1280" height="720" src="//sendvid.com/embed/3dydo9ug" frameborder="0" allowfullscreen></iframe>
+[<iframe width="1280" height="720" src="//sendvid.com/embed/3dydo9ug" frameborder="0" allowfullscreen></iframe>](https://videos4.sendvid.com/4c/bd/3dydo9ug.mp4?validfrom=1795876566&validto=1795890966&rate=180k&hash=gXTyDwJ3vHxMDNTaB%2B8uqLWMkHo%3D)
 
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
