@@ -123,7 +123,7 @@ Build-All-Windows.bat
 
 1. Make a backup of the game directory and any existing `controls.ini`.
 2. Install a compatible **Win32** Ultimate ASI Loader as `dinput8.dll` beside `AI6WIN.exe`. The loader itself is not included.
-3. Create a `scripts` folder beside `AI6WIN.exe` if it does not already exist, then copy the built `BinikuKeyboard.asi` into it as `scripts\\BinikuKeyboard.asi`. Ultimate ASI Loader supports loading plugins from this folder; see the [loader usage documentation](https://github.com/ThirteenAG/Ultimate-ASI-Loader#usage).
+3. Create a `scripts` folder beside `AI6WIN.exe` if it does not already exist, then copy the built `BinikuKeyboard.asi` into it as `scripts/BinikuKeyboard.asi`. Ultimate ASI Loader supports loading plugins from this folder; see the [loader usage documentation](https://github.com/ThirteenAG/Ultimate-ASI-Loader#usage).
 4. Copy `controls.ini.example` to `controls.ini` only for a new configuration. Preserve an existing `controls.ini` if it contains your preferred settings.
 5. Install one caption option:
 
@@ -133,7 +133,7 @@ Build-All-Windows.bat
    .\tools\Install-UpstreamCaptionASI.ps1 -SourceDll 'C:\Path\To\original-d3d9.dll' -GameDirectory 'D:\Path\To\Biniku no Kaori'
    ```
 
-   The helper creates `scripts\\BinikuCaption.asi` (and creates the `scripts` folder if needed); it does not alter or delete the source DLL and does not overwrite an existing `BinikuCaption.asi` unless `-Force` is supplied. The exact upstream file has no explicit license in the original repository, so obtain and use it according to the rights holder's terms. It is not redistributed here.
+   The helper creates `scripts/BinikuCaption.asi` (and creates the `scripts` folder if needed); it does not alter or delete the source DLL and does not overwrite an existing `BinikuCaption.asi` unless `-Force` is supplied. The exact upstream file has no explicit license in the original repository, so obtain and use it according to the rights holder's terms. It is not redistributed here.
 
    **Option B — experimental source port:** build `BinikuCaption.ASI/` and copy `build\Win32\Release\BinikuCaption.asi` beside the game. Test it separately before relying on it.
 
