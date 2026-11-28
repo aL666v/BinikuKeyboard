@@ -1,6 +1,4 @@
-# BinikuKeyboard — Biniku no Kaori keyboard controls and caption support
-
-## Features
+# BinikuKeyboard — A mod that adds keyboard inputs to Exploration mode in _Biniku no Kaori -Netori Netorare Yari Yarare-_
 
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
