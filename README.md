@@ -23,7 +23,7 @@ Cautious movement is based on timed pulses, **not automatic game-hotspot detecti
 
 There are two distinct ways to use the captions:
 
-1. **Known-tested upstream binary rename:** the original compiled `d3d9.dll` from the [YounTL English patch repository](https://github.com/yountl/biniku) can be copied and renamed to `BinikuCaption.asi`. The binary itself is not recompiled or modified. The project maintainer tested this renamed copy with `BinikuKeyboard.asi`, Ultimate ASI Loader, and DXVK; all worked together. See [third-party notices](THIRD_PARTY_NOTICES.md) and the helper script under `tools/`.
+1. **Known-tested upstream binary rename:** the original compiled `d3d9.dll` from the [YounTL English patch repository](https://github.com/yountl/biniku) can be copied and renamed to `BinikuCaption.asi`. The binary itself is not recompiled or modified. The project maintainer tested this renamed copy with `BinikuKeyboard.asi` and Ultimate ASI Loader; both plugins loaded and the captions worked. See [third-party notices](THIRD_PARTY_NOTICES.md) and the helper script under `tools/`.
 2. **Independent source reimplementation:** `BinikuCaption.ASI/` contains a separate C++ implementation of the four caption buffer replacements. It does not proxy Direct3D. This source reimplementation has **not** yet been built with MSVC or runtime-tested, so it should be treated as experimental until it passes the test procedure in `BinikuCaption.ASI/README.md`.
 
 The upstream repository does publish a compiled `d3d9.dll`, but no source code or explicit license was found. The binary is therefore not embedded in this repository. Attribution does not itself grant redistribution permission. The helper script copies a local upstream binary supplied by the user and renames only its destination filename; it leaves the source copy intact.
@@ -138,7 +138,7 @@ Build-All-Windows.bat
    **Option B — experimental source port:** build `BinikuCaption.ASI/` and copy `build\Win32\Release\BinikuCaption.asi` into the game's `scripts/` folder. Test it separately before relying on it.
 
 6. Do not install both caption options simultaneously. They patch the same caption locations.
-7. If using DXVK, keep DXVK's own `d3d9.dll` in the game root. Ultimate ASI Loader remains as `dinput8.dll` in the game root; both Biniku plugins live under `scripts/`. Keep `controls.ini` in the game root. Do not replace DXVK's DLL.
+7. Keep Ultimate ASI Loader as `dinput8.dll` in the game root; both Biniku plugins live under `scripts/`. Keep `controls.ini` in the game root.
 8. Build or copy the configuration utility and use **Locate AI6WIN.exe** to select the game directory when necessary.
 
 ## Upstream translation contributions
@@ -165,9 +165,9 @@ The exact durations are adjustable. Start with the defaults and tune gradually. 
 
 - Target: the verified 32-bit `AI6WIN.exe` build described in `docs/CAPTION_PORTING_NOTES.md` for the caption source reimplementation.
 - The caption source port refuses to patch when the executable fingerprint or expected caption bytes do not match.
-- The tested renamed upstream caption binary and keyboard ASI were confirmed to work together under DXVK.
+- The tested renamed upstream caption binary and keyboard ASI were confirmed to work together through Ultimate ASI Loader.
 - Timed movement pulses do not detect or predict hotspot boundaries.
-- No game executable, game resource archive, Ultimate ASI Loader binary, or DXVK binary is included.
+- No game executable, game resource archive, or Ultimate ASI Loader binary is included.
 - The upstream caption binary and Leticiel's `mes.zip` attachment are not included because their redistribution terms have not been established.
 
 See [`docs/TESTING_STATUS.md`](docs/TESTING_STATUS.md) for the distinction between user-confirmed runtime tests and remaining source-port verification.
