@@ -135,7 +135,7 @@ Build-All-Windows.bat
 
    The helper creates `scripts/BinikuCaption.asi` (and creates the `scripts` folder if needed); it does not alter or delete the source DLL and does not overwrite an existing `BinikuCaption.asi` unless `-Force` is supplied. The exact upstream file has no explicit license in the original repository, so obtain and use it according to the rights holder's terms. It is not redistributed here.
 
-   **Option B — experimental source port:** build `BinikuCaption.ASI/` and copy `build\Win32\Release\BinikuCaption.asi` beside the game. Test it separately before relying on it.
+   **Option B — experimental source port:** build `BinikuCaption.ASI/` and copy `build\Win32\Release\BinikuCaption.asi` into the game's `scripts/` folder. Test it separately before relying on it.
 
 6. Do not install both caption options simultaneously. They patch the same caption locations.
 7. If using DXVK, keep DXVK's own `d3d9.dll` in the game root. Ultimate ASI Loader remains as `dinput8.dll` in the game root; both Biniku plugins live under `scripts/`. Keep `controls.ini` in the game root. Do not replace DXVK's DLL.
