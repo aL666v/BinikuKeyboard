@@ -15,7 +15,7 @@
 
 ## Game installation layout
 
-Install the compiled plugins in `<GameDirectory>\\scripts\\`:
+Install the compiled plugins in `<GameDirectory>/scripts/`:
 
 ```text
 <GameDirectory>/
@@ -28,4 +28,8 @@ Install the compiled plugins in `<GameDirectory>\\scripts\\`:
     └── BinikuCaption.asi
 ```
 
-The native build outputs remain under `build\\Win32\\Release\\`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build\\GameInstall\\scripts\\` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
+The native build outputs remain under `build/Win32/Release/`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build/GameInstall/scripts/` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
+
+## Loader compatibility
+
+Ultimate ASI Loader documents `scripts` as a supported ASI plugin directory. Its default `LoadFromScriptsOnly=0` scans both the loader folder and supported plugin folders, including `scripts`. The exact Biniku deployment in this folder should still be confirmed with a quick launch test after moving the two ASIs.
