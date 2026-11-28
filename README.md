@@ -2,7 +2,7 @@
 
 A source repository for keyboard-driven exploration and Inspection Mode caption support for **Biniku no Kaori** (AI6WIN engine).
 
-This main-branch integration snapshot combines the native x86 keyboard ASI, a separate caption ASI source reimplementation, and the Kotlin / Jetpack Compose Desktop configuration utility. It is a source snapshot, **not yet a tagged `1.0.0` release**.
+This main-branch integration snapshot combines the native x86 keyboard ASI, a separate caption ASI source reimplementation, and the Kotlin / Jetpack Compose Desktop configuration utility.
 
 ## Features
 
