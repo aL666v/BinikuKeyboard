@@ -1,0 +1,3 @@
+LIBRARY "BinikuKeyboard"
+EXPORTS
+    InitializeASI
