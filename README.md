@@ -36,11 +36,9 @@ Cautious movement is based on timed pulses, **not automatic game-hotspot detecti
 2. Configure anything from the controls.ini file or the GUI. Your choice.
 3. Change the window title inside controls.ini to use this mod on other languages.
 
-## Upstream translation contributions
+## Original Files
 
 The original caption DLL was contributed by **Cosetto** in [issue #1](https://github.com/yountl/biniku/issues/1); maintainer **YounTL** thanked Cosetto and stated that a new release had been published with the DLL. The backlog text-wrapping correction was contributed separately by **Leticiel** in [issue comment #2137239081](https://github.com/yountl/biniku/issues/1#issuecomment-2137239081), which includes the `mes.zip` attachment. See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-The `mes.zip` attachment is a translation/message resource, not source code for this project. It is referenced and attributed but is not bundled in this source archive; no separate license for that attachment was identified. Obtain it from the upstream issue and use it according to its contributor's terms.
 
 ## Configuration and defaults
 
