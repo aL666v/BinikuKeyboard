@@ -14,7 +14,7 @@ The root MIT license applies to original project-authored code only. It does not
 
 [Issue #1](https://github.com/yountl/biniku/issues/1) was opened by **Cosetto**, who attached `d3d9.zip` and wrote that the DLL should patch the four missing buttons. YounTL replied: “Thanks a lot for the help @Cosetto ! I've published a new release with this DLL!”
 
-The maintainer of this project tested the upstream compiled binary after copying it and changing the copy's filename from `d3d9.dll` to `BinikuCaption.asi`. Ultimate ASI Loader loaded it alongside `BinikuKeyboard.asi`; the Inspection Mode captions worked with DXVK active. The file contents are not changed by the rename.
+The maintainer of this project tested the upstream compiled binary after copying it and changing the copy's filename from `d3d9.dll` to `BinikuCaption.asi`. Ultimate ASI Loader loaded it alongside `BinikuKeyboard.asi`; the Inspection Mode captions worked. The file contents are not changed by the rename.
 
 The upstream DLL has no explicit license in the original repository. For that reason this source archive does **not** redistribute the binary. Obtain it from the upstream repository and respect its rights holder's terms. The helper `tools/Install-UpstreamCaptionASI.ps1` copies a local file and renames the destination only; it does not download, modify, or delete the original.
 
@@ -39,6 +39,5 @@ The GUI's palette values are based on KDE's Breeze Dark color scheme. The upstre
 ## Runtime tools not bundled
 
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) is required to load ASI plugins. Obtain a Win32 build compatible with this x86 game separately.
-- [DXVK](https://github.com/doitsujin/dxvk) is optional and is not included.
 
-No game executable, game resource archive, upstream caption binary, `mes.zip` attachment, ASI loader binary, or DXVK binary is included in this archive.
+No game executable, game resource archive, upstream caption binary, `mes.zip` attachment, or ASI loader binary is included in this archive.
