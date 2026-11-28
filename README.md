@@ -34,6 +34,7 @@ Cautious movement is based on timed pulses, **not automatic game-hotspot detecti
 
 1. Extract Everything inside the archive to game's folder
 2. Configure anything from the controls.ini file or the GUI. Your choice.
+3. Change the window title inside controls.ini to use this mod on other languages.
 
 ## Upstream translation contributions
 
