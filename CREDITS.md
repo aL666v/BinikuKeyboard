@@ -9,10 +9,9 @@ Thanks to **YounTL** for maintaining the [Biniku no Kaori English Patch](https:/
 
 This project does not claim authorship of the upstream translation strings, caption DLL, or backlog resource fix. Their rights and licensing remain with their respective contributors/rightsholders.
 
-## Loader and graphics compatibility
+## Plugin loader
 
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) by its respective contributors.
-- [DXVK](https://github.com/doitsujin/dxvk) by its respective contributors.
 
 ## GUI references and dependencies
 
