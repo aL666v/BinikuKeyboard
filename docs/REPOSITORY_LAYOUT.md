@@ -21,14 +21,13 @@ Install the compiled plugins in `<GameDirectory>/scripts/`:
 <GameDirectory>/
 ├── AI6WIN.exe
 ├── dinput8.dll                 # Ultimate ASI Loader
-├── d3d9.dll                    # DXVK, when used
 ├── controls.ini                # Keyboard ASI configuration
 └── scripts/
     ├── BinikuKeyboard.asi
     └── BinikuCaption.asi
 ```
 
-The native build outputs remain under `build/Win32/Release/`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build/GameInstall/scripts/` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader, DXVK DLL, and `controls.ini` are not moved into `scripts`.
+The native build outputs remain under `build/Win32/Release/`. `Build-ASIs-Release-Win32.bat` also copies both outputs into `build/GameInstall/scripts/` as a convenient staging folder. Copy the desired `.asi` files from that staged folder into the actual game's `scripts` folder. The game-root loader and `controls.ini` are not moved into `scripts`.
 
 ## Loader compatibility
 
