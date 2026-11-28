@@ -26,9 +26,9 @@ The virtual cursor keeps the Windows pointer stationary while the game receives 
 ## Installation
 
 1. Extract one of the release archives.
-2. Make sure a compatible **32-bit Ultimate ASI Loader** is installed as `dinput8.dll` beside `AI6WIN.exe`. The loader is not included.
+2. Make sure a compatible **32-bit [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader)** is installed as `dinput8.dll` beside `AI6WIN.exe`. The loader is not included.
 3. Put `BinikuKeyboard.asi` in a `scripts` folder beside `AI6WIN.exe`. Create the folder if needed.
-4. Keep `controls.ini` beside `AI6WIN.exe`, not inside `scripts`. For a fresh setup, copy `controls.ini.example` and rename the copy to `controls.ini`. Do not overwrite an existing configuration.
+4. Keep `controls.ini` beside `AI6WIN.exe`, not inside `scripts`. For a fresh setup, download [`controls.ini.example`](controls.ini.example), rename the copy to `controls.ini`, and place it beside `AI6WIN.exe`. Do not overwrite an existing configuration.
 5. Launch the game.
 
 The game folder should look like this:
