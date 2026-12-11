@@ -6,16 +6,13 @@ https://sendvid.com/3dydo9ug
 
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
-- **W** — forward
+- **W** — move forward.
 - **A / D** — rotate left / right.
 - **S** — performs a two-pulse 180-degree turnaround.
 - **F8** — toggle keyboard movement on/off.
 - **F12** — emergency stop. Re-enable with F8.
-- Virtual cursor integration keeps the Windows desktop cursor stationary while the game receives the required mouse messages.
-- Optional physical-click takeover is configurable. Physical mouse movement is not used for the virtual cursor movement path.
+- Optional physical-click takeover is configurable. Physical mouse movement is not used for the virtual cursor movement.
 - Focus-loss handling releases synthetic input.
-
-Cautious movement is based on timed pulses, **not automatic game-hotspot detection**. A step can still enter Inspection Mode if the player is already close enough to an interactive hotspot.
 
 ### Caption translation (`BinikuCaption.asi`)
 
@@ -38,7 +35,7 @@ Cautious movement is based on timed pulses, **not automatic game-hotspot detecti
 
 ## Original Files
 
-The original caption DLL was contributed by **Cosetto** in [issue #1](https://github.com/yountl/biniku/issues/1); maintainer **YounTL** thanked Cosetto and stated that a new release had been published with the DLL. The backlog text-wrapping correction was contributed separately by **Leticiel** in [issue comment #2137239081](https://github.com/yountl/biniku/issues/1#issuecomment-2137239081), which includes the `mes.zip` attachment. See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The original caption DLL was contributed by **Cosetto** in [issue #1](https://github.com/yountl/biniku/issues/1). The backlog text-wrapping correction was contributed separately by **Leticiel** in [issue comment #2137239081](https://github.com/yountl/biniku/issues/1#issuecomment-2137239081), which includes the `mes.zip` attachment. See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Configuration and defaults
 
