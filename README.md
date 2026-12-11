@@ -6,10 +6,10 @@ https://sendvid.com/3dydo9ug
 
 ### Keyboard movement (`BinikuKeyboard.asi`)
 
-- **W** — forward movement. With cautious approach enabled, each fresh press produces one timed forward step and releases automatically.
-- **A / D** — rotate left / right. With cautious rotation enabled, each fresh press produces one timed rotation step and releases automatically.
+- **W** — forward
+- **A / D** — rotate left / right.
 - **S** — performs a two-pulse 180-degree turnaround.
-- **F8** — toggle keyboard movement on/off. Disabling movement releases synthetic input and cancels pending actions.
+- **F8** — toggle keyboard movement on/off.
 - **F12** — emergency stop. Re-enable with F8.
 - Virtual cursor integration keeps the Windows desktop cursor stationary while the game receives the required mouse messages.
 - Optional physical-click takeover is configurable. Physical mouse movement is not used for the virtual cursor movement path.
