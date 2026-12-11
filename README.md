@@ -36,20 +36,6 @@ https://sendvid.com/3dydo9ug
 
 The original caption DLL was contributed by **Cosetto** in [issue #1](https://github.com/yountl/biniku/issues/1). The backlog text-wrapping correction was contributed separately by **Leticiel** in [issue comment #2137239081](https://github.com/yountl/biniku/issues/1#issuecomment-2137239081), which includes the `mes.zip` attachment. See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-## Configuration and defaults
-
-The example configuration is in [`controls.ini`](controls.ini.example). Important cautious-mode settings include:
-
-```ini
-[Approach]
-SafeApproach=0
-ForwardStepMs=90
-SafeRotation=0
-RotationStepMs=80
-```
-
-The exact durations are adjustable. Start with the defaults and tune gradually. Disabling cautious mode restores held movement for the relevant direction.
-
 ## License
 
 Upstream binaries, game resources, or other dependencies sources; read [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`CREDITS.md`](CREDITS.md).
