@@ -11,8 +11,7 @@ https://sendvid.com/3dydo9ug
 - **S** — performs a two-pulse 180-degree turnaround.
 - **F8** — toggle keyboard movement on/off.
 - **F12** — emergency stop. Re-enable with F8.
-- Optional physical-click takeover is configurable. Physical mouse movement is not used for the virtual cursor movement.
-- Focus-loss handling releases synthetic input.
+- Optional physical-click configurable.
 
 ### Caption translation (`BinikuCaption.asi`)
 
